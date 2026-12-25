@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hello world, I'm BrookeD56831 🚀
 
-<!--
-**BrookeD56831/BrookeD56831** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer · Reading source code for fun
 
-Here are some ideas to get you started:
+> Data analyst | TypeScript. Tinkering with Linux. Never far from fermentation. 📚 🌿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Toolbox
+
+- `Rust`
+- `C#`
+- `SQL`
+- `Go`
+- `Perl`
+
+### Curious about
+
+- automation
+- debugging
+
+### Currently
+
+- 🔨 Building a data pipeline
+- 🧪 Exploring CLI design
+
+### Languages
+
+- Slovak & Croatian speaker
+
+_Cheers!_
